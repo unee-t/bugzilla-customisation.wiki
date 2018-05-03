@@ -1,4 +1,4 @@
-[Associated issue](https://github.com/unee-t/bugzilla-customisation/issues/46)
+[Associated issue #46](https://github.com/unee-t/bugzilla-customisation/issues/46)
 
 Once an invitation is created in the MEFE, we need this invitation to be processed in the BZFE.
 # Invitation in a role for a given unit:
