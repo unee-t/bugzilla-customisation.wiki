@@ -1,3 +1,2 @@
-Welcome to the bugzilla-customisation wiki!
-
-This is where we will document the important things you need to know
+How to restart an awry instance on AWS production:
+https://s.natalian.org/2019-08-29/ecs-overview-terminate.mp4
